@@ -1,5 +1,3 @@
-# Installation  
-  
 ## Prerequisite:  
   
 * node >= 7.x
